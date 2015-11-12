@@ -1,0 +1,24 @@
+Developing Cordova plugins for the Codename One platform is largely the same as developing Cordova plugins for any other platform.  The process is most similar to Android due to its shared java heritage, but there are some differences.
+
+It may seem a little unintuitive, treating Codename One as a platform, since Codename One itself is a multi-platform toolkit that allows you to deploy to many different platforms. But for the purposes of plugin development, Codename One should indeed be regarded as a separate platform.
+
+== General Process for Developing Plugins
+
+. Create a Codename One Library project in Netbeans
+. Add all "www" files for the plugin inside the "src/html" directory of the project.
+. Add a "plugin.xml" file to the "src" directory of the project, but follow the naming convension "cordova-plugin-pluginname.xml"  (where plugginname is replaced with your plugin's name).
+. If your plugin needs to use any native functionality, implement the CordovaPlugin interface to respond to your "exec()" queries from javascript.
+
+== General Process for Installing Plugins
+
+. Copy the cordova-plugin-pluginname.cn1lib file into your project's "lib" directory.
+. Select "Codename One" > "Refresh Libs"
+. In terminal or command line:
++
+-----
+$ cd /path/to/my/project
+$ cd cordova-tools
+$ ant
+-----
++
+This will generate the cordova_plugins.js javascript file based on the cordova-plugin-xxx.xml files that are part of the project.
