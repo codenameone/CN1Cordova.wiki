@@ -22,3 +22,8 @@ $ ant
 -----
 +
 This will generate the cordova_plugins.js javascript file based on the cordova-plugin-xxx.xml files that are part of the project.
+. Inside your application's start() method, call `app.addPlugin("pluginname", new YourPlugin());` to register your plugin's native handler with the application. (In this case we assume that `YourPlugin` was the name of the class you created that implements the `CordovaPlugin` interface.
+
+== Example Plugins
+
+. https://github.com/codenameone/CN1Cordova/tree/master/cordova-plugin-camera[Source of the camera plugin]
