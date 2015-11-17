@@ -5,7 +5,8 @@ It may seem a little unintuitive, treating Codename One as a platform, since Cod
 == General Process for Developing Plugins
 
 . Create a Codename One Library project in Netbeans
-. Add all "www" files for the plugin inside the "src/html" directory of the project.
+. Add all "www" files for the plugin inside the "src/html/plugins/cordova-plugin-pluginname/www" directory of the project (where "pluginname" is the name of the plugin)
+.. Currently you must also wrap each .js file inside a function to make it compatible with Cordova's plugin format.  See the .js files in the camera plugin for an example.
 . Add a "plugin.xml" file to the "src" directory of the project, but follow the naming convension "cordova-plugin-pluginname.xml"  (where plugginname is replaced with your plugin's name).
 . If your plugin needs to use any native functionality, implement the CordovaPlugin interface to respond to your "exec()" queries from javascript.
 
