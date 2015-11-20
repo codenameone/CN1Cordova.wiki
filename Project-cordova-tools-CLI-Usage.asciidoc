@@ -92,6 +92,51 @@ This, like the *add plugin by ID* variant, will generate a Codename One Cordova 
 === Example Usage
 
 ----
+$ ant add-plugin -Dsource=../cordova-plugin-statusbar
+Buildfile: /path/to/myapp/cordova-tools/build.xml
+
+add-plugin:
+[generateCordovaLibraryProject] id was not specified but source was.  Trying to load id from project at ../cordova-plugin-statusbar
+[generateCordovaLibraryProject] Trying to load plugin.xml from source ../cordova-plugin-statusbar
+     [copy] Copying 22 files to /path/to/myapp/plugins/cordova-plugin-statusbar
+     [copy] Copied 15 empty directories to 9 empty directories under /path/to/myapp/plugins/cordova-plugin-statusbar
+     [copy] Copying 1 file to /path/to/myapp/plugins/cordova-plugin-statusbar/src/html/plugins/cordova-plugin-statusbar/www
+     [copy] Copying 1 file to /path/to/myapp/plugins/cordova-plugin-statusbar/src
+[generateCordovaLibraryProject] Codename One Cordova library project successfully created at /path/to/myapp/plugins/cordova-plugin-statusbar
+
+BUILD SUCCESSFUL
+Total time: 0 seconds
+Steves-iMac:cordova-tools shannah$ 
+----
+
+== Adding a Plugin From a URL or Github Repository
+
+----
+ant -Dsource=<source>
+----
+
+*Description*: Adds a cordova plugin to the app.
+
+This is effectively the same as the "add by path" variant, except you can specify an `http` or `https` URL to a github repository where the plugin can be downloaded.
+
+=== Properties
+
+[cols="5*"]
+|===
+| Name 
+| Description 
+| Required 
+| Example 
+| Default 
+
+| `source` 
+| The path to the plugin's directory that is being imported. 
+| Yes 
+| /Users/shannah/plugins/cordova-plugin-camera
+| None 
+|===
+
+----
 $ ant add-plugin -Dsource=https://github.com/apache/cordova-plugin-device
 Buildfile: /path/to/myapp/cordova-tools/build.xml
 
