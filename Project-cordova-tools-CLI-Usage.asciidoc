@@ -65,7 +65,7 @@ Total time: 2 seconds
 == Adding a Plugin From a Source Path
 
 ----
-ant -Dsource=<source>
+ant add-plugin -Dsource=<source>
 ----
 
 *Description*: Adds a cordova plugin to the app.
@@ -112,7 +112,7 @@ Steves-iMac:cordova-tools shannah$
 == Adding a Plugin From a URL or Github Repository
 
 ----
-ant -Dsource=<source>
+ant add-plugin -Dsource=<source>
 ----
 
 *Description*: Adds a cordova plugin to the app.
