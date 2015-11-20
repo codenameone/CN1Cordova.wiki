@@ -132,7 +132,7 @@ This is effectively the same as the "add by path" variant, except you can specif
 | `source` 
 | The path to the plugin's directory that is being imported. 
 | Yes 
-| /Users/shannah/plugins/cordova-plugin-camera
+| https://github.com/apache/cordova-plugin-device
 | None 
 |===
 
