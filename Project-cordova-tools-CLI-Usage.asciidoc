@@ -62,5 +62,28 @@ BUILD SUCCESSFUL
 Total time: 2 seconds
 ----
 
+== Adding a Plugin From a Source Path
 
+----
+ant -Dsource=<source>
 
+*Description*: Adds a cordova plugin to the app.
+
+This, like the *add plugin by ID* variant, will generate a Codename One Cordova Library project inside the "plugins" directory.  If the plugin doesn't include any native portions, then this project should work seamlessly with your app.  If the plugin includes some native functionality, then you'll need to implement the native portions manually.
+
+=== Properties
+
+[cols="5*"]
+|===
+| Name 
+| Description 
+| Required 
+| Example 
+| Default 
+
+| `source` 
+| The path to the plugin's directory that is being imported. 
+| Yes 
+| /Users/shannah/plugins/cordova-plugin-camera
+| None 
+|===
