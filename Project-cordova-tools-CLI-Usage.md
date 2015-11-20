@@ -31,7 +31,26 @@ This will generate a Codename One Cordova Library project in this project's "plu
 | --- | --- | --- | --- | --- |
 | `id` | The module ID.  This should match the ID of the module in the cordova plugin repository. | Yes | `cordova-plugin-media` | None |
 
+### Example Usage
 
+~~~~
+$ ant add-plugin -Did=cordova-plugin-media
+Buildfile: /path/to/myapp/cordova-tools/build.xml
+
+add-plugin:
+[generateCordovaLibraryProject] , ant.project.default-target=help, java.vm.specification.name=Java Virtual Machine Specification, sun.io.unicode.encoding=UnicodeBig, user.name=shannah, java.vm.specification.vendor=Oracle Corporation, java.home=/Library/Java/JavaVirtualMachines/jdk1.8.0_11.jdk/Contents/Home/jre, ant.file=/path/to/myapp/cordova-tools/build.xml, dest=/path/to/myapp/plugins, user.home=/Users/shannah, os.arch=x86_64}
+     [exec] Creating a new cordova project.
+     [exec] Fetching plugin "cordova-plugin-media" via npm
+     [copy] Copying 22 files to /path/to/myapp/plugins/cordova-plugin-media
+     [copy] Copied 15 empty directories to 9 empty directories under /path/to/myapp/plugins/cordova-plugin-media
+     [copy] Copying 3 files to /path/to/myapp/plugins/cordova-plugin-media/src/html/plugins/cordova-plugin-media/www
+     [copy] Copying 1 file to /path/to/myapp/plugins/cordova-plugin-media/src
+[generateCordovaLibraryProject] Codename One Cordova library project successfully created at /path/to/myapp/plugins/cordova-plugin-media
+   [delete] Deleting directory /var/folders/k7/b5qdhxt88v58wp008k8yxy180000gn/T/cordova4960894754828736926temp
+
+BUILD SUCCESSFUL
+Total time: 2 seconds
+~~~~
 
 
 
