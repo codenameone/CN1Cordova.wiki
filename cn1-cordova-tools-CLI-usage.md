@@ -69,6 +69,8 @@ ant create -Dsource=<source> [-Ddest=<dest>]
 | `source` | The path to the cordova app project to import.  | Yes | /path/to/my/app | None |
 | `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
 
+NOTE:  This target will also generate library projects for each plugin of the app inside the resulting project's "plugins" directory.  Each of these projects is a Netbeans Codename One Library project, with a "cordova-tools" directory of its own, and a set of targets for updating the parent project.  Native code is not imported automatically.  You'll need to implement native plugins in Java.
+
 ### Example Usage
 
 Creating a new Netbeans project, importing the existing Cordova app at `../../sample-inputs/WeatherApp`.  This will set the package name and app name to match the settings in the WeatherApp's config XML file.
