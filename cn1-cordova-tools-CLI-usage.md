@@ -56,6 +56,21 @@ BUILD SUCCESSFUL
 Total time: 0 seconds
 ~~~~
 
+## Converting Existing Cordova App to a Netbeans project
+
+~~~~
+ant create -Dsource=<source> [-Ddest=<dest>]
+~~~~
+
+### Properties
+
+| Name | Description | Required | E.g. | Default |
+|---|---|---|---|---|
+| `source` | The path to the cordova app project to import.  | Yes | /path/to/my/app | None |
+| `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
+
+### Example Usage
+
 Creating a new Netbeans project, importing the existing Cordova app at `../../sample-inputs/WeatherApp`.  This will set the package name and app name to match the settings in the WeatherApp's config XML file.
 
 ~~~~
@@ -83,20 +98,6 @@ refresh-plugins:
 BUILD SUCCESSFUL
 Total time: 1 second
 ~~~~
-
-
-## Converting Existing Cordova App to a Netbeans project
-
-~~~~
-ant create -Dsource=<source> [-Ddest=<dest>]
-~~~~
-
-### Properties
-
-| Name | Description | Required | E.g. | Default |
-|---|---|---|---|---|
-| `source` | The path to the cordova app project to import.  | Yes | /path/to/my/app | None |
-| `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
 
 ## Creating a New Library Project
 
