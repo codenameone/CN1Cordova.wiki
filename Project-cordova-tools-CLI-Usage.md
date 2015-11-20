@@ -38,7 +38,6 @@ $ ant add-plugin -Did=cordova-plugin-media
 Buildfile: /path/to/myapp/cordova-tools/build.xml
 
 add-plugin:
-[generateCordovaLibraryProject] , ant.project.default-target=help, java.vm.specification.name=Java Virtual Machine Specification, sun.io.unicode.encoding=UnicodeBig, user.name=shannah, java.vm.specification.vendor=Oracle Corporation, java.home=/Library/Java/JavaVirtualMachines/jdk1.8.0_11.jdk/Contents/Home/jre, ant.file=/path/to/myapp/cordova-tools/build.xml, dest=/path/to/myapp/plugins, user.home=/Users/shannah, os.arch=x86_64}
      [exec] Creating a new cordova project.
      [exec] Fetching plugin "cordova-plugin-media" via npm
      [copy] Copying 22 files to /path/to/myapp/plugins/cordova-plugin-media
