@@ -157,3 +157,11 @@ add-plugin:
 BUILD SUCCESSFUL
 Total time: 3 seconds
 ----
+
+== Refreshing Plugins
+
+After adding a Cordova plugin to your app, either using the *add-plugin* target described above, or by adding a cn1lib to your project, you'll need to run the *refresh-plugins* task in order to regenerate a few configuration files in the project.
+
+----
+ant refresh-plugins
+----
