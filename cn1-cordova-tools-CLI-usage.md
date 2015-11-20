@@ -114,3 +114,5 @@ ant create-plugin -Did=<id> [-Dsource=<source>] [-Ddest=<dest>]
 | `id` | The Cordova plugin ID.  If no `source` is provided, then this will attempt to import the plugin from the Cordova plugin repository using the cordova CLI/npm. | Yes | `cordova-plugin-media` | None |
 | `source` | Optional path to the plugin's directory (e.g. /cordova-app/plugins/cordova-plugin-media) or a URL to a git repository with the plugin | No | `/path/to/cordova-app/plugins/cordova-plugin-media` or `https://github.com/someone/aplugin.git#r0.0.1:/my/sub/dir` | None |
 | `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
+
+NOTE:  If you create a library project as a child directory of a Codename One Cordova App project, then the library can be easily kept in sync using its "install" target in its "cordova-tools" directory.
