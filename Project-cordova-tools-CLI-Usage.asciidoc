@@ -27,9 +27,19 @@ This will generate a Codename One Cordova Library project in this project's "plu
 
 === Properties
 
-| Name | Description | Required | Example | Default |
-| --- | --- | --- | --- | --- |
-| `id` | The module ID.  This should match the ID of the module in the cordova plugin repository. | Yes | `cordova-plugin-media` | None |
+|===
+| Name 
+| Description 
+| Required 
+| Example 
+| Default 
+
+| `id` 
+| The module ID.  This should match the ID of the module in the cordova plugin repository. 
+| Yes 
+| `cordova-plugin-media` 
+| None 
+|===
 
 === Example Usage
 
