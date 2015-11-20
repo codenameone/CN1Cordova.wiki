@@ -88,3 +88,27 @@ This, like the *add plugin by ID* variant, will generate a Codename One Cordova 
 | /Users/shannah/plugins/cordova-plugin-camera
 | None 
 |===
+
+=== Example Usage
+
+----
+$ ant add-plugin -Dsource=https://github.com/apache/cordova-plugin-device
+Buildfile: /path/to/myapp/cordova-tools/build.xml
+
+add-plugin:
+[generateCordovaLibraryProject] id was not specified but source was.  Trying to load id from project at https://github.com/apache/cordova-plugin-device
+[generateCordovaLibraryProject] Using Cordova CLI to try to load plugin from https://github.com/apache/cordova-plugin-device
+     [exec] Creating a new cordova project.
+     [exec] Fetching plugin "https://github.com/apache/cordova-plugin-device" via git clone
+     [exec] Repository "https://github.com/apache/cordova-plugin-device" checked out to git ref "master".
+[generateCordovaLibraryProject] Trying to load plugin.xml from source /var/folders/k7/b5qdhxt88v58wp008k8yxy180000gn/T/cordova8384082667355978121temp/hello/plugins/cordova-plugin-device
+     [copy] Copying 22 files to /path/to/myapp/plugins/cordova-plugin-device
+     [copy] Copied 15 empty directories to 9 empty directories under /path/to/myapp/plugins/cordova-plugin-device
+     [copy] Copying 1 file to /path/to/myapp/plugins/cordova-plugin-device/src/html/plugins/cordova-plugin-device/www
+     [copy] Copying 1 file to /path/to/myapp/plugins/cordova-plugin-device/src
+[generateCordovaLibraryProject] Codename One Cordova library project successfully created at /path/to/myapp/plugins/cordova-plugin-device
+   [delete] Deleting directory /var/folders/k7/b5qdhxt88v58wp008k8yxy180000gn/T/cordova8384082667355978121temp
+
+BUILD SUCCESSFUL
+Total time: 3 seconds
+----
