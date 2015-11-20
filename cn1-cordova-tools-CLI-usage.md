@@ -36,6 +36,23 @@ ant create -Did=<id> -Dname=<name> [-Ddest=<dest>]
 | `name` | The name for the app.  This will also be used for the name of the project's directory.  Spaces and special characters will be stripped out for the directory name. | Yes | Hello World | None |
 | `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
 
+### Example Usage
+
+~~~~
+Steves-iMac:cn1-cordova-tools shannah$ ant create -Did=com.codename1.hello -Dname="Hello Cordova"
+Buildfile: /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/build.xml
+
+create:
+[createCordovaApp] Output directory is /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools
+     [copy] Copying 90 files to /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova
+     [copy] Copied 63 empty directories to 17 empty directories under /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova
+[createCordovaApp] Updating Netbeans properties file /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova/nbproject/project.properties
+[createCordovaApp] Your Codename One Cordova Project has been created at /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova.  
+[createCordovaApp] You can now open this project in NetBeans
+
+BUILD SUCCESSFUL
+Total time: 0 seconds
+~~~~
 ## Converting Existing Cordova App to a Netbeans project
 
 ~~~~
