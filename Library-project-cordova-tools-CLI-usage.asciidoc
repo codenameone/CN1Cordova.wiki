@@ -1,0 +1,14 @@
+Every Codename One Cordova library project contains a subdirectory named "cordova-tools" which contains an ANT script for performing useful cordova-related management function such as installing the plugin in the parent application.
+
+== Listing Targets
+
+----
+Steves-iMac:cordova-tools shannah$ ant -p
+Buildfile: /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/WeatherApp/plugins/cordova-plugin-device/cordova-tools/build.xml
+Tools for cordova applications
+Main targets:
+
+ help     CLI Usage instructions
+ install  Builds the project, and installs the plugin in the parent Cordova application project
+Default target: help
+----
