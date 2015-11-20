@@ -27,6 +27,7 @@ This will generate a Codename One Cordova Library project in this project's "plu
 
 === Properties
 
+[cols="3*"]
 |===
 | Name 
 | Description 
