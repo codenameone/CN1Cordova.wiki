@@ -2,9 +2,7 @@ The cn1-cordova-tools project includes a set of ANT targets to generate Codename
 
 See [Installation Instructions](https://github.com/codenameone/CN1Cordova#installing-the-tools) before reading this doc.
 
-## Usage
-
-### Listing Available Targets
+## Listing Available Targets
 
 ~~~~
 $ ant -p
@@ -24,13 +22,13 @@ Main targets:
 Default target: help
 ~~~~
 
-### Creating a New Project
+## Creating a New Project
 
 ~~~~
 ant create -Did=<id> -Dname=<name> [-Ddest=<dest>]
 ~~~~
 
-#### Properties
+### Properties
 
 | Name | Description | Required | E.g. | Default |
 |---|---|---|---|---|
@@ -38,14 +36,29 @@ ant create -Did=<id> -Dname=<name> [-Ddest=<dest>]
 | `name` | The name for the app.  This will also be used for the name of the project's directory.  Spaces and special characters will be stripped out for the directory name. | Yes | Hello World | None |
 | `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
 
-### Converting Existing Cordova App to a Netbeans project
+## Converting Existing Cordova App to a Netbeans project
 
 ~~~~
 ant create -Dsource=<source> [-Ddest=<dest>]
 ~~~~
+
+### Properties
 
 | Name | Description | Required | E.g. | Default |
 |---|---|---|---|---|
 | `source` | The path to the cordova app project to import.  | Yes | /path/to/my/app | None |
 | `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
 
+## Creating a New Library Project
+
+~~~~
+ant create-plugin -Did=<id> [-Dsource=<source>] [-Ddest=<dest>]
+~~~~
+
+### Properties
+
+| Name | Description | Required | E.g. | Default |
+|---|---|---|---|---|
+| `id` | The Cordova plugin ID.  If no `source` is provided, then this will attempt to import the plugin from the Cordova plugin repository using the cordova CLI/npm. | Yes | `cordova-plugin-media` | None |
+| `source` | Optional path to the plugin's directory (e.g. /cordova-app/plugins/cordova-plugin-media) or a URL to a git repository with the plugin | No | `/path/to/cordova-app/plugins/cordova-plugin-media` or `https://github.com/someone/aplugin.git#r0.0.1:/my/sub/dir` | None |
+| `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
