@@ -38,21 +38,53 @@ ant create -Did=<id> -Dname=<name> [-Ddest=<dest>]
 
 ### Example Usage
 
+Creating a new Cordova Project with package name "com.codename1.hello" and app name "Hello Cordova"
+
 ~~~~
-Steves-iMac:cn1-cordova-tools shannah$ ant create -Did=com.codename1.hello -Dname="Hello Cordova"
-Buildfile: /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/build.xml
+$ ant create -Did=com.codename1.hello -Dname="Hello Cordova"
+Buildfile: /path/to/cn1-cordova-tools/build.xml
 
 create:
-[createCordovaApp] Output directory is /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools
-     [copy] Copying 90 files to /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova
-     [copy] Copied 63 empty directories to 17 empty directories under /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova
-[createCordovaApp] Updating Netbeans properties file /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova/nbproject/project.properties
-[createCordovaApp] Your Codename One Cordova Project has been created at /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/HelloCordova.  
+[createCordovaApp] Output directory is /path/to/cn1-cordova-tools
+     [copy] Copying 90 files to /path/to/cn1-cordova-tools/HelloCordova
+     [copy] Copied 63 empty directories to 17 empty directories under /path/to/cn1-cordova-tools/HelloCordova
+[createCordovaApp] Updating Netbeans properties file /path/to/cn1-cordova-tools/HelloCordova/nbproject/project.properties
+[createCordovaApp] Your Codename One Cordova Project has been created at /path/to/cn1-cordova-tools/HelloCordova.  
 [createCordovaApp] You can now open this project in NetBeans
 
 BUILD SUCCESSFUL
 Total time: 0 seconds
 ~~~~
+
+Creating a new Netbeans project, importing the existing Cordova app at `../../sample-inputs/WeatherApp`.  This will set the package name and app name to match the settings in the WeatherApp's config XML file.
+
+~~~~
+$ ant create -Dsource=../../sample-inputs/WeatherApp
+Buildfile: /path/to/cn1-cordova-tools/build.xml
+
+create:
+[createCordovaApp] Output directory is /path/to/cn1-cordova-tools
+     [copy] Copying 90 files to /path/to/cn1-cordova-tools/WeatherApp
+     [copy] Copied 63 empty directories to 17 empty directories under /path/to/cn1-cordova-tools/WeatherApp
+Trying to override old definition of task help
+
+import:
+[importCordovaApp] The plugin cordova-plugin-whitelist was not automatically imported.  Please install the equivalent plugin as a .cn1lib
+     [copy] Copying 9 files to /path/to/cn1-cordova-tools/WeatherApp/src/html
+[createCordovaApp] Couldn't convert version, Codename One versions must be decimal numbers for increased portability
+[importCordovaApp] Updating Netbeans properties file /path/to/dist/cn1-cordova-tools/WeatherApp/nbproject/project.properties
+[importCordovaApp] Successfully imported cordova project at ../../sample-inputs/WeatherApp
+
+refresh-plugins:
+[generateCordovaPlugins] /path/to/cn1-cordova-tools/WeatherApp/src/html/cordova_plugins.js was generated successfully.
+[createCordovaApp] Your Codename One Cordova Project has been created at /path/to/cn1-cordova-tools/WeatherApp.  
+[createCordovaApp] You can now open this project in NetBeans
+
+BUILD SUCCESSFUL
+Total time: 1 second
+~~~~
+
+
 ## Converting Existing Cordova App to a Netbeans project
 
 ~~~~
