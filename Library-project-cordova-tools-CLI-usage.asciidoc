@@ -12,3 +12,11 @@ Main targets:
  install  Builds the project, and installs the plugin in the parent Cordova application project
 Default target: help
 ----
+
+== Building & Installing Plugin
+
+----
+ant install
+----
+
+*Description*: Builds the plugin project as a cn1lib file, copies the cn1lib into the parent Codename One project, and refreshes the projects libs so that the changes are immediately ready to be tested.
