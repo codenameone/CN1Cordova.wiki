@@ -1,1 +1,51 @@
-Under construction
+The cn1-cordova-tools project includes a set of ANT targets to generate Codename One Cordova App, and Plugin Netbeans projects.
+
+See [Installation Instructions](https://github.com/codenameone/CN1Cordova#installing-the-tools) before reading this doc.
+
+## Usage
+
+### Listing Available Targets
+
+~~~~
+$ ant -p
+~~~~
+
+e.g.
+
+~~~~
+Steves-iMac:cn1-cordova-tools shannah$ ant -p
+Buildfile: /Users/shannah/cn1_files/CN1Cordova/tests/test_builds/dist/cn1-cordova-tools/build.xml
+Tools for creating Codename One Cordova Projects
+Main targets:
+
+ create         Create a new Codename One cordova project
+ create-plugin  Create a new Codename One cordova library project
+ help           CLI Usage instructions
+Default target: help
+~~~~
+
+### Creating a New Project
+
+~~~~
+ant create -Did=<id> -Dname=<name> [-Ddest=<dest>]
+~~~~
+
+#### Properties
+
+| Name | Description | Required | E.g. | Default |
+|---|---|---|---|---|
+| `id` | The package name for the app.  | Yes | com.codename1.hello | None |
+| `name` | The name for the app.  This will also be used for the name of the project's directory.  Spaces and special characters will be stripped out for the directory name. | Yes | Hello World | None |
+| `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
+
+### Converting Existing Cordova App to a Netbeans project
+
+~~~~
+ant create -Dsource=<source> [-Ddest=<dest>]
+~~~~
+
+| Name | Description | Required | E.g. | Default |
+|---|---|---|---|---|
+| `source` | The path to the cordova app project to import.  | Yes | /path/to/my/app | None |
+| `dest` | The destination directory where the project should be created.  This should point to the parent directory of the resulting project, and not the project directory itself. | No | /Users/shannah/myprojects | The cn1-cordova-tools directory |
+
