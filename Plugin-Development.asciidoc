@@ -27,6 +27,22 @@ Many plugins require native components to work properly.  Porting native compone
 app.addPlugin("Camera", new CameraPlugin());
 ----
 
+== Working with the Library Project
+
+Once you have "added a plugin" to your app, you will have a separate Netbeans Project for the plugin located inside your app's *plugins* directory.  E.g. If you added the "cordova-plugin-camera" plugin, you would fine the project at plugins/cordova-plugin-camera.
+
+This project will have its own "cordova-tools" directory with an ANT build script and some useful targets for building your app, and synchronizing it with the parent project.  
+
+**Building the Project**
+
+----
+$ cd plugins/cordova-plugin-camera/cordova-tools
+$ ant install
+----
+
+This will build the cn1lib, and install it in the parent application so that it is ready to test.
+
+
 == Example Plugins
 
 . https://github.com/codenameone/CN1Cordova/tree/master/cordova-plugin-camera[Source of the camera plugin]
