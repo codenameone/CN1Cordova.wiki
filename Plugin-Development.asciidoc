@@ -15,7 +15,17 @@ NOTE: Only the cross-platform portions of the plugin will be included initially.
 
 https://github.com/codenameone/CN1Cordova/wiki/Project-cordova-tools-CLI-Usage[See the Project Cordova Tools CLI Usage page for details on other variants of the "add-plugin" target].
 
+=== Implementing the Native Portions
 
+Many plugins require native components to work properly.  Porting native components over to Codename One involves the following process:
+
+1. Implement the http://codenameone.github.io/CN1Cordova/javadoc/cordova/com/codename1/cordova/CordovaPlugin.html[CordovaPlugin interface].
+2. Register your `CordovaPlugin` class with your `CordovaApplication` instance inside your app's `start()` method:
++
+[source,java]
+----
+app.addPlugin("Camera", new CameraPlugin());
+----
 
 == Example Plugins
 
