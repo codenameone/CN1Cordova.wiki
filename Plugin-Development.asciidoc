@@ -42,6 +42,7 @@ $ ant install
 
 This will build the cn1lib, and install it in the parent application so that it is ready to test.
 
+https://github.com/codenameone/CN1Cordova/wiki/Library-project-cordova-tools-CLI-usage[Full CLI Usage Instructions for Library Project]
 
 == Example Plugins
 
