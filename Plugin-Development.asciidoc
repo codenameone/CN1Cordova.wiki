@@ -1,29 +1,21 @@
-Developing Cordova plugins for the Codename One platform is largely the same as developing Cordova plugins for any other platform.  The process is most similar to Android due to its shared java heritage, but there are some differences.
+== Porting Cordova Plugins to Work inside Codename One
 
-It may seem a little unintuitive, treating Codename One as a platform, since Codename One itself is a multi-platform toolkit that allows you to deploy to many different platforms. But for the purposes of plugin development, Codename One should indeed be regarded as a separate platform.
+Cordova has a vast library of plugins that can be added to any project.  When working in the Codename One environment, plugins work a little differently than in a standard Cordova Project.  In a standard Cordova project, you install plugins using the `cordova add plugin` CLI command.  In Codename One, we use an ANT build script to automate the conversion of plugins into cn1libs.
 
-== General Process for Developing Plugins
+== Example
 
-. Create a Codename One Library project in Netbeans
-. Add all "www" files for the plugin inside the "src/html/plugins/cordova-plugin-pluginname/www" directory of the project (where "pluginname" is the name of the plugin)
-.. Currently you must also wrap each .js file inside a function to make it compatible with Cordova's plugin format.  See the .js files in the camera plugin for an example.
-. Add a "plugin.xml" file to the "src" directory of the project, but follow the naming convension "cordova-plugin-pluginname.xml"  (where plugginname is replaced with your plugin's name).
-. If your plugin needs to use any native functionality, implement the CordovaPlugin interface to respond to your "exec()" queries from javascript.
+----
+$ cd /path/to/myapp/cordova-tools
+$ ant add-plugin -Did=cordova-plugin-media
+----
 
-== General Process for Installing Plugins
+This will download the https://www.npmjs.com/package/cordova-plugin-media["cordova-plugin-media" plugin] from the https://cordova.apache.org/plugins/[Cordova Plugin Repository], convert it to a Netbeans Library project which is saved at `/path/to/myapp/plugins/cordova-plugin-media`, build the project, and install the resulting cordova-plugin-media.cn1lib into the application project.
 
-. Copy the cordova-plugin-pluginname.cn1lib file into your project's "lib" directory.
-. Select "Codename One" > "Refresh Libs"
-. In terminal or command line:
-+
------
-$ cd /path/to/my/project
-$ cd cordova-tools
-$ ant
------
-+
-This will generate the cordova_plugins.js javascript file based on the cordova-plugin-xxx.xml files that are part of the project.
-. Inside your application's start() method, call `app.addPlugin("pluginname", new YourPlugin());` to register your plugin's native handler with the application. (In this case we assume that `YourPlugin` was the name of the class you created that implements the `CordovaPlugin` interface.
+NOTE: Only the cross-platform portions of the plugin will be included initially.  If the plugin includes any native components, those will have to be manually ported over.  However, this process shouldn't be terribly difficult since the Codename One Cordova Native API is very similar to the Android Cordova Native API.
+
+https://github.com/codenameone/CN1Cordova/wiki/Project-cordova-tools-CLI-Usage[See the Project Cordova Tools CLI Usage page for details on other variants of the "add-plugin" target].
+
+
 
 == Example Plugins
 
