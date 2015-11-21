@@ -19,7 +19,7 @@ https://github.com/codenameone/CN1Cordova/wiki/Project-cordova-tools-CLI-Usage[S
 
 Many plugins require native components to work properly.  Porting native components over to Codename One involves the following process:
 
-1. Implement the http://codenameone.github.io/CN1Cordova/javadoc/cordova/com/codename1/cordova/CordovaPlugin.html[CordovaPlugin interface].
+1. Implement the http://codenameone.github.io/CN1Cordova/javadoc/cordova/com/codename1/cordova/CordovaPlugin.html[CordovaPlugin interface].  Check out the https://github.com/codenameone/CN1Cordova/blob/master/cordova-plugin-camera/src/com/codename1/demos/cordova/plugins/camera/CameraPlugin.java[CameraPlugin] class as an example.
 2. Register your `CordovaPlugin` class with your `CordovaApplication` instance inside your app's `start()` method:
 +
 [source,java]
